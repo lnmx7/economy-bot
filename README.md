@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/economy-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/economy_bot.zip)
 
 **Version:** 1.1.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Dark Studio` `Economy` `Coins` `Daily`
 
 ## 🚀 Setup
