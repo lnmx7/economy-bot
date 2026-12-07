@@ -2,7 +2,7 @@
 
 > A simple Discord economy bot: a random daily reward with /daily, balances with /balance, transfers between members with /give and the richest 10 with /top. Balances are global across servers and saved in economy.json. Now also with /work (hourly job) and /gamble (a 45% double-or-nothing bet).
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/economy-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/economy_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/economy-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/economy_bot.zip)
 
 **Version:** 1.1.0  
 **Language:** JavaScript  
@@ -40,6 +40,6 @@ node index.js
 بوت ديسكورد اقتصاد بسيط: مكافأة يومية عشوائية بأمر /daily، ورصيد بأمر /balance، وتحويل عملات بين الأعضاء بأمر /give، وقائمة أغنى 10 بأمر /top. الرصيد عام لكل السيرفرات وينحفظ في ملف economy.json. وأضفنا /work للشغل كل ساعة و/gamble للمراهنة بفرصة 45% تضاعف المبلغ.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/economy-bot/releases)
